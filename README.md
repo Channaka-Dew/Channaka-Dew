@@ -93,6 +93,6 @@ Tool/script to compare data between two SQL tables and identify missing records 
 
 ## 📫 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME
-- GitHub: https://github.com/YOUR_USERNAME
-- Email: your.email@example.com
+- LinkedIn:
+- GitHub: https://github.com/Channaka-Dew
+- Email: cha.dew27@gmail.com
